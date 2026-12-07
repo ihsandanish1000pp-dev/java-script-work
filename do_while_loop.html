@@ -183,11 +183,99 @@
 
 
 
-   let i = 20;
-   do{
-    document.write(i);
-    i--
-   } while(i>=0);
+       let l = 20;
+       do{
+        document.write(i);
+        i--
+       } while(l>=0);
+
+
+
+       let v = 0;
+       do{
+        document.write(v + "</br>");
+        v++
+       } while(v<=5)
+
+
+    let o = 10;
+
+    do {
+        console.log('Hello');
+        o++;
+
+    } while (o < 5);
+
+
+
+
+
+    let y = 10;
+    do{
+        document.write('Hello world');
+        y++
+    } while(y<5)
+
+
+
+
+    let z = 0;
+    do {
+        document.write('Hello Ihsan');
+        z++
+    } while (z < 4);
+
+
+
+
+    let product = ['Mobile', 'Mouse', 'Keyborad', 'Screen', 'Laptop'];
+    let i = 0;
+    do {
+        document.write((i + 0) + ':' + product[i] + "</br>");
+        i++
+    } while (i < product.length)
+
+
+
+
+    let find = ['Mobile', 'Mouse', 'Keyborad', 'Screen', 'Laptop'];
+    let found = false;
+    let t = 0;
+
+    do {
+        if (find[t] === 'Laptop') {
+            found = true;
+            break;
+        }
+        t++
+    } while (t < find.length);
+
+    if (found) {
+        document.write(`Laptop Found :` + ' Laptop  found')
+    } else {
+        document.write(`Not Found :` + 'Not Found Laptop');
+    }
+
+
+
+
+
+
+    let number = [10, 30, 50, 60, 70, 80, 20,];
+    let h = 0;
+
+
+    do {
+        if (number[h] === 40) {
+            h++;
+            continue;
+        }
+
+        document.write(number[h] + "</br>");
+        h++
+
+    } while (h < number.length);
+
 </script>
 
 </html>
