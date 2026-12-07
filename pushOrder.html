@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h5>Your Order</h5>
+
+    <div id="orderList"></div>
+    <button id="AddBurgar">Add Burgar</button>
+    <button id="AddPizz">Add Pizz</button>
+    <button id="AddFrise">Add Frise</button>
+
+    <br><br>
+    <div id="totalItem"></div>
+</body>
+
+
+<script>
+
+    let cart = []
+    let BurgarBtn = document.getElementById('AddBurgar');
+    let PizzBtn = document.getElementById('AddPizz');
+    let AddFrise = document.getElementById('AddFrise');
+
+
+    BurgarBtn.addEventListener('click', function () {
+        cart.push('Burgar');
+
+        document.getElementById('orderList').innerHTML = cart;
+        document.getElementById('totalItem').innerHTML = `Total Item :` + cart.length;
+    })
+
+
+    PizzBtn.addEventListener('click', function () {
+        cart.push('pizz');
+
+        document.getElementById('orderList').innerHTML = cart;
+        document.getElementById('totalItem').innerHTML = `Total Item :` + cart.length;
+    })
+
+
+    AddFrise.addEventListener('click', function () {
+        cart.push('Frise');
+
+        document.getElementById('orderList').innerHTML = cart;
+        document.getElementById('totalItem').innerHTML = `Total Item :` + cart.length;
+    })
+
+
+
+
+</script>
+
+</html>

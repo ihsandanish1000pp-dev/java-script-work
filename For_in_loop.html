@@ -2,63 +2,121 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
 </head>
 
 <body>
-    <h1>For In loop</h1>
+  <h1>For In loop</h1>
 </body>
 
 <script>
 
-//   let name = {
+  //   let name = {
 
-//      Name : 'Ihsan',
-//      Age : '22',
-//      city : 'Rawalpinde',
-//   }
+  //      Name : 'Ihsan',
+  //      Age : '22',
+  //      city : 'Rawalpinde',
+  //   }
 
-//  for( let user in name){
-      
-//      document.write(user + " : " + name[user]+ "<br/>")
-//  }
+  //  for( let user in name){
 
-
-
-
-
-//   let student = {
-
-//      Name: 'Ihsan',
-//      Age : '22',
-//      sbject : 'Javscript',
-//      marks : '85',
-//      grade : 'A',
-//   }
-
-
-//    for(let user in student){
-//     document.write(user + " : " + student[user] + "<br/>");
-//    }
+  //      document.write(user + " : " + name[user]+ "<br/>")
+  //  }
 
 
 
 
-  let Employee = {
 
-     name : 'Ihsan',
-     position: 'Frontend Devloper',
-     compeny : 'SwisMax Solution',
-     salary : 80000,
-     city : 'Isb',
+  //   let student = {
+
+  //      Name: 'Ihsan',
+  //      Age : '22',
+  //      sbject : 'Javscript',
+  //      marks : '85',
+  //      grade : 'A',
+  //   }
+
+
+  //    for(let user in student){
+  //     document.write(user + " : " + student[user] + "<br/>");
+  //    }
+
+
+
+
+  // let Employee = {
+
+  //    name : 'Ihsan',
+  //    position: 'Frontend Devloper',
+  //    compeny : 'SwisMax Solution',
+  //    salary : 80000,
+  //    city : 'Isb',
+  // }
+
+
+  // for(let user in Employee){
+  //   document.write(user + " : " + Employee[user] + "<br/>")
+  // }
+
+
+
+
+
+
+  // let Employee = {
+  //   Name: 'Ihsan', age: 24,
+  // }
+
+
+  // for (item in Employee) {
+  //   document.write('Users' + " : " + Employee[item] + "</br>")
+  // }
+
+
+
+
+
+  let emplyeee = [
+    { Name: 'Ihsan', age: 22, Salery: 80000 },
+    { Name: 'Danihs', age: 34, Salery: 20000 },
+    { Name: 'Ihsan Ullah', age: 22, Salery: 30000 },
+    { Name: 'Noman', age: 27, Salery: 50000 },
+    { Name: 'Sami', age: 26, Salery: 30000 },
+    { Name: 'Khan', age: 25, Salery: 20000 },
+  ];
+
+  for (item in emplyeee) {
+    for (let key in emplyeee[item]) {
+      document.write(
+        key + " : " + emplyeee[item][key] + "</br>"
+      )
+    }
+
   }
 
 
-  for(let user in Employee){
-    document.write(user + " : " + Employee[user] + "<br/>")
-  }
+
+
+  // let seEmployee = [
+  //   {
+  //     Name : 'Danihs',
+  //     age : 44,
+  //   },
+  //   {
+  //     Name: 'Ihsan',
+  //     age: 55,
+  //   }
+  // ];
+
+  //  for(let item in seEmployee){
+  //     for(let key in seEmployee[item]){
+  //       document.write(
+  //          key + ":" + seEmployee[key][item] + "</br>"
+  //       )
+  //     }
+  //  }
 </script>
 
 </html>
