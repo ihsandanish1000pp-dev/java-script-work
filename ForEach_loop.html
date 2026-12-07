@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h4>For Each Looop</h4>
+</body>
+
+
+<script>
+
+
+    // let Name = ['Ihsan', 'Danish', 'Khan', 'Bangash'];
+    // Name.forEach(function (item) {
+    //     console.log(item)
+    // })
+
+
+
+
+    // let food = [
+    //     { Name: 'Burgar', price: 300 },
+    //     { Name: 'pizz', price: 500 },
+    //     { Name: 'checken Karye', price: 600 },
+    // ]
+
+    // food.forEach(function (item) {
+    //     document.write(item.Name + `-Rs` + item.price + "</br>");
+    // })
+
+
+
+
+    let foods = [
+        { Name: 'Burger', price: 300, category: 'Fast Food' },
+        { Name: 'Pizza', price: 500, category: 'Fast Food' },
+        { Name: 'Salad', price: 200, category: 'Healthy Food' },
+        { Name: 'Biryani', price: 400, category: 'Desi Food' },
+        { Name: 'Biryani', price: 800, category: 'Desi Food' },
+    ];
+
+    foods.forEach(function (item) {
+        if (item.price >= 500) {
+            document.write(item.Name, item.price, item.category +"</br>")
+        }
+    })
+</script>
+
+</html>
