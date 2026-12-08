@@ -12,8 +12,10 @@
 
     <h1>Pop Method</h1>
 
-    <button onclick="removeProduct()">Remove list item</button>
+    <button id="remove">Remove list item</button>
     <div id="result"></div>
+    <div id="totalItems"></div>
+
 </body>
 
 
@@ -43,25 +45,42 @@
 
 
 
-    let list = ['Ihsan', 'Danihs', 'Usmna', 'Sami', 'Nasirrr', 'Kashif'];
+    // let list = ['Ihsan', 'Danihs', 'Usmna', 'Sami', 'Nasirrr', 'Kashif'];
 
 
-    function showProducts() {
-        let output = ''
-        for (let i = 0; i < list.length; i++) {
-         output += (i + 1) + " : " + list[i] + "<br/>";
-        }
+    // function showProducts() {
+    //     let output = ''
+    //     for (let i = 0; i <vr list.length; i++) {
+    //      output += (i + 1) + " : " + list[i] + "<br/>";
+    //     }
 
-         document.getElementById('result').innerHTML = output;
-    }
+    //      document.getElementById('result').innerHTML = output;
+    // }
 
 
-    function removeProduct(){
-         list.pop();
-         showProducts()
-    }
+    // function removeProduct(){
+    //      list.pop();
+    //      showProducts()
+    // }
 
-    showProducts()
+    // showProducts()
+
+
+
+
+    // let name = ['Ihsan' , 'Danihs' , 'Khan' , 'Bangash'];
+    // name.pop();
+    // document.write(name);
+    // document.write(name.length)
+
+
+    // let cart = ['Mobile', 'Laptop', 'Mouse', 'Keyboard']
+    // let removeProduct = document.getElementById('remove');
+    // removeProduct.addEventListener('click', function () {
+    //     cart.pop();
+    //     document.getElementById('result').innerHTML = cart;
+    //         document.getElementById("totalItems").innerHTML = `Total Item: ${cart.length}`
+    // })
 </script>
 
 </html>

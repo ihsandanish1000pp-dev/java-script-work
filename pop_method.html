@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="Result"></div>
+    <div id="totalItems"></div>
+    <button id="remove">Remove Item</button>
+
+
+</body>
+
+
+
+<script>
+
+    let cart = ['Mobile', 'Mouse', 'Laptop'];
+    let removeProduct = document.getElementById('remove');
+
+    function displayitem() {
+        document.getElementById('Result').innerHTML = cart;
+        document.getElementById('totalItems').innerHTML = ` total Items : ${cart.length}`
+    }
+
+    displayitem()
+
+    removeProduct.addEventListener('click', function () {
+        cart.pop();
+        displayitem();
+    })
+</script>
+
+</html>
