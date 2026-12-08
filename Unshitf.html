@@ -8,28 +8,40 @@
 </head>
 
 <body>
-    <!-- <h2> Unshift !!</h2> -->
+    <h4>Unshift !!</h4>
+     <button id="addProduct">Add product</button>
+     <div id="result"></div>
+     <div id="totalItems"></div>
 </body>
 
 
-
 <script>
+    // let cart = ['Mobile', 'Mouse'];
+    // cart.unshift('Screen', 'Keyborad');
+    // document.write(cart)+"</br>"
+    // document.write(cart.length)
 
-       let i = ['Ihsan' , 'Danihs' , 'Khan'];
-       i.unshift('Mubrik');
-       document.write(i.join('<br/>'));
 
 
+   let cart = ['Mobil', 'Mouse' , 'Keyborad' , 'Laptop'];
+   let add = document.getElementById('addProduct');
 
-    let student = ['Ihsan', 'Danihs', 'Khan', 'Sami'];
-    let std = '';
-    student.unshift('Ali');
-    student.unshift('Ahmad');
-    for (let i = 0; i < student.length; i++) {
-        std += (i + 1) + " : " + student[i] + "<br/>";
-    }
-    document.write(std);
-    document.write(`Total Student : ` + student.length)
+   function displayitem(){
+     
+       document.getElementById('result').innerHTML = cart;
+       document.getElementById('totalItems').innerHTML = ` Total Items : ${cart.length} `
+   }
+
+   displayitem();
+
+
+    add.addEventListener('click' , function(){
+        cart.unshift('Screen', ),
+        cart.unshift('Tablate'),
+        cart.unshift('Hp Laptop')
+        displayitem();
+    })
+    
 </script>
 
 </html>
