@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- Filter Method -->
+
+    <!-- <div id="products"></div> -->
+
+
+    <h2>Our Products</h2>
+
+    <button id="filterBtn">Show Products Above 10000</button>
+
+    <div id="products"></div>
+</body>
+
+
+<script>
+    // let arr = [10, 20, 30, 50, 40];
+
+    // let Newarr = arr.filter(function (item) {
+    //     return item >= 30
+    // })
+
+    // document.write(Newarr)
+
+
+
+
+
+    // let products = [
+    //     { Name: 'Laptop', Price: 4000, quntity: 50 },
+    //     { Name: 'Mouse', Price: 6000, quntity: 60 },
+    //     { Name: 'Keybord', Price: 2000, quntity: 90 },
+    //     { Name: 'Mobile', Price: 10000, quntity: 40 },
+    //     { Name: 'Screen', Price: 5000, quntity: 80 },
+    //     { Name: 'Moniter', Price: 50000, quntity: 80 },
+    //     { Name: 'Charger', Price: 70000, quntity: 10 }
+    // ]
+
+
+    //  let NewProduct = products.filter(function(item){
+    //      return  item.Price >=10000
+    //  })
+
+    //  console.log(NewProduct)
+
+
+    // let NewProduct = products.filter(function (item) {
+    //     return item.Price >= 10000;
+    // });
+
+    // console.log(NewProduct);
+
+
+
+
+
+    let products = [
+        { Name: 'Laptop', Price: 40000 },
+        { Name: 'Mouse', Price: 1000 },
+        { Name: 'Keyboard', Price: 2000 },
+        { Name: 'Mobile', Price: 30000 },
+        { Name: 'Screen', Price: 15000 },
+        { Name: 'Charger', Price: 500 }
+    ];
+
+    // All products display
+    function showProducts(data) {
+
+        let productHTML = data.map(function (item) {
+            return `
+            <div>
+                <h3>${item.Name}</h3>
+                <p>Price: Rs ${item.Price}</p>
+            </div>
+        `;
+        });
+
+        document.getElementById('products').innerHTML =
+            productHTML.join('');
+    }
+
+    showProducts(products);
+
+
+    // Filter button
+    document.getElementById('filterBtn').addEventListener('click', function () {
+
+        let NewProduct = products.filter(function (item) {
+            return item.Price >= 10000;
+        });
+
+        showProducts(NewProduct);
+
+    });
+
+</script>
+
+</html>
