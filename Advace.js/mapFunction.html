@@ -11,6 +11,7 @@
     <h4>Map Function</h4>
     <div id="productscart"></div>
     <div id="EmployeList"></div>
+    <div id="total"></div>
 </body>
 
 
@@ -43,31 +44,33 @@
 
 
 
-    let Employe = [
+    //     let Employe = [
 
-        { Name: 'Laptop', Price: 40000, quntity: 4 },
-        { Name: 'Mobile', Price: 30000, quntity: 6 },
-        { Name: 'screen', Price: 20000, quntity: 9 },
-        { Name: 'Tblate', Price: 60000, quntity: 8 },
-    ];
+    //         { Name: 'Laptop', Price: 40000, quntity: 4 },
+    //         { Name: 'Mobile', Price: 30000, quntity: 6 },
+    //         { Name: 'screen', Price: 20000, quntity: 9 },
+    //         { Name: 'Tblate', Price: 60000, quntity: 8 },
+    //     ];
 
+    //      let total = 0;
 
-    let EmployeList = Employe.map(function (item) {
+    //     let EmployeList = Employe.map(function (item) {
 
-        return `
-            
-              <div> 
-                
-                      <h1> ${item.Name} </h1>
-                        <p> ${item.Price + 5000}</p>
-                        <p> ${item.quntity} </p>
-                <div>
+    //         return `
 
-           `
-    })
+    //               <div> 
 
-    document.getElementById('EmployeList').innerHTML = EmployeList.join("");
+    //                       <h1> ${item.Name} </h1>
+    //                         <p> ${item.Price*item.quntity}</p>
+    //                         <p> Quntitty :   ${item.quntity} </p>
+    //                         <p> Total : ${total}</p>
+    //                 <div>
 
+    //            `
+    //     })
+
+    //     document.getElementById('EmployeList').innerHTML = EmployeList.join("");
+    //    document.getElementById('total').innerHTML = `Grand -` + total.join('');
 
 
 
@@ -113,6 +116,53 @@
 
     //     // document.write(Semploye)
     //     document.write(JSON.stringify(Semploye));
-    // </script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    let Employe = [
+        { Name: 'Laptop', Price: 40000, quntity: 4 },
+        { Name: 'Mobile', Price: 30000, quntity: 6 },
+        { Name: 'screen', Price: 20000, quntity: 9 },
+        { Name: 'Tblate', Price: 60000, quntity: 8 }
+    ];
+
+    let total = 0;
+
+    let EmployeList = Employe.map(function (item) {
+
+        let productTotal = item.Price * item.quntity;
+
+        total = total + productTotal;
+
+        return `
+        <div>
+            <h1>${item.Name}</h1>
+            <p>Price: ${item.Price}</p>
+            <p>Quantity: ${item.quntity}</p>
+            <p>Total: ${productTotal}</p>
+        </div>
+    `;
+    });
+
+    document.getElementById('EmployeList').innerHTML =
+        EmployeList.join('');
+
+    document.getElementById('total').innerHTML =
+        `Grand Total: ${total}`;
+
+     </script>
 
 </html>
