@@ -5,6 +5,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+
+    <style>
+         .hi{
+              display: inline;
+         }
+    </style>
 </head>
 
 <body>
@@ -123,6 +129,36 @@
 
 
 
+    // let Employe = [
+    //     { Name: 'Laptop', Price: 40000, quntity: 4 },
+    //     { Name: 'Mobile', Price: 30000, quntity: 6 },
+    //     { Name: 'screen', Price: 20000, quntity: 9 },
+    //     { Name: 'Tblate', Price: 60000, quntity: 8 }
+    // ];
+
+    // let total = 0;
+
+    // let EmployeList = Employe.map(function (item) {
+
+    //     let productTotal = item.Price * item.quntity;
+
+    //     total = total + productTotal;
+
+    //     return `
+    //     <div>
+    //         <h1>${item.Name}</h1>
+    //         <p>Price: ${item.Price}</p>
+    //         <p>Quantity: ${item.quntity}</p>
+    //         <p>Total: ${productTotal}</p>
+    //     </div>
+    // `;
+    // });
+
+    // document.getElementById('EmployeList').innerHTML =
+    //     EmployeList.join('');
+
+    // document.getElementById('total').innerHTML =
+    //     `Grand Total-: ${total}`;
 
 
 
@@ -132,37 +168,45 @@
 
 
 
-    let Employe = [
-        { Name: 'Laptop', Price: 40000, quntity: 4 },
-        { Name: 'Mobile', Price: 30000, quntity: 6 },
-        { Name: 'screen', Price: 20000, quntity: 9 },
-        { Name: 'Tblate', Price: 60000, quntity: 8 }
+
+
+
+
+
+
+
+    let products = [
+
+        { Name: 'Laptop', Price: 4000, quntity: 50 },
+        { Name: 'Mouse', Price: 6000, quntity: 60 },
+        { Name: 'Keybord', Price: 2000, quntity: 90 },
+        { Name: 'Mobile', Price: 1000, quntity: 40 },
+        { Name: 'Screen', Price: 5000, quntity: 80 },
+        { Name: 'Moniter', Price: 5000, quntity: 80 },
+        { Name: 'Charger', Price: 7000, quntity: 10 },
     ];
 
-    let total = 0;
+    let total = 0
+    let NewProduct = products.map(function (item) {
 
-    let EmployeList = Employe.map(function (item) {
-
-        let productTotal = item.Price * item.quntity;
-
-        total = total + productTotal;
+        let totalProduct = item.Price * item.quntity;
+        let total = totalProduct;
 
         return `
-        <div>
-            <h1>${item.Name}</h1>
-            <p>Price: ${item.Price}</p>
-            <p>Quantity: ${item.quntity}</p>
-            <p>Total: ${productTotal}</p>
-        </div>
-    `;
-    });
+          
+                 <div class = 'hi'> 
+                     
+                     </h5> ${item.Name}<h5>
+                     <p> ${item.Price} </p>
+                     <p> Quntity : ${item.quntity} </p>
+                    <p> Total: ${totalProduct} <p>           
+                    </div>
+          `
+    })
 
-    document.getElementById('EmployeList').innerHTML =
-        EmployeList.join('');
+    document.getElementById('productscart').innerHTML = NewProduct.join('');
+    document.getElementById('total').innerHTML = `Grand Total -:` + total.join("")
 
-    document.getElementById('total').innerHTML =
-        `Grand Total: ${total}`;
-
-     </script>
+</script>
 
 </html>

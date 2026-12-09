@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h5>Map Function</h5>
+
+    <div id="Products"></div>
+    <div id="total"></div>
+</body>
+
+
+
+<script>
+    let productcart = [
+
+        {
+            Name: 'laptop',
+            Price: 3300,
+            quntity: 80,
+        },
+
+
+
+
+        {
+            Name: 'moniter',
+            Price: 700,
+            quntity: 4,
+        },
+
+
+
+        {
+            Name: 'screen',
+            Price: 200,
+            quntity: 10,
+        },
+
+
+
+        {
+            Name: 'mobile',
+            Price: 200,
+            quntity: 80,
+        },
+    ];
+
+    let total = 0
+
+
+    let NewProduct = productcart.map(function (item) {
+        let productTotal = item.Price * item.quntity;
+        let total = productTotal;
+
+        return `
+            
+             <div>   
+                
+                    <h4> ${item.Name} </h4>
+                    <p> ${item.Price} <p>
+                    <p> Quntity: ${item.quntity} <p>
+                    <p> Total : ${ productTotal} <p>
+                <div>
+             
+          `
+    })
+
+
+     document.getElementById('Products').innerHTML = NewProduct.join("");
+     document.getElementById('total').innerHTML = ` Grand total -:`+ total.join("");
+</script>
+
+</html>
