@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h4>Map Function</h4>
+    <div id="productscart"></div>
+    <div id="EmployeList"></div>
+</body>
+
+
+<script>
+
+    // let products = [
+    //     { Name: 'Laptop', Price: 40000, quntity: 4 },
+    //     { Name: 'Mobile', Price: 30000, quntity: 6 },
+    //     { Name: 'screen', Price: 20000, quntity: 9 },
+    //     { Name: 'Tblate', Price: 60000, quntity: 8 },
+    // ]
+
+
+    // let NewProduct = products.map(function (item) {
+
+    //     return `
+
+    //                 <div>   
+    //                      <h3> ${item.Name} </h3>   
+    //                      <p> ${item.Price} </p>  
+    //                      <p>Quantity: ${item.quntity}</p>
+    //                 <div>
+
+    //              `
+    // })
+
+    // document.getElementById('productscart').innerHTML = NewProduct.join("");
+
+
+
+
+
+    let Employe = [
+
+        { Name: 'Laptop', Price: 40000, quntity: 4 },
+        { Name: 'Mobile', Price: 30000, quntity: 6 },
+        { Name: 'screen', Price: 20000, quntity: 9 },
+        { Name: 'Tblate', Price: 60000, quntity: 8 },
+    ];
+
+
+    let EmployeList = Employe.map(function (item) {
+
+        return `
+            
+              <div> 
+                
+                      <h1> ${item.Name} </h1>
+                        <p> ${item.Price + 5000}</p>
+                        <p> ${item.quntity} </p>
+                <div>
+
+           `
+    })
+
+    document.getElementById('EmployeList').innerHTML = EmployeList.join("");
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    //     let Employe = [
+
+    //         { Name: 'Ihsan', age: 25, salary: 50000 },
+    //         { Name: 'Danihs', age: 46, salary: 50000 },
+    //         { Name: 'Khan', age: 16, salary: 50000 },
+    //         { Name: 'laqman', age: 22, salary: 50000 },
+    //         { Name: 'Nasir', age: 86, salary: 50000 },
+    //         { Name: 'Sami', age: 27, salary: 50000 },
+    //     ]
+
+
+
+    //     let Semploye = Employe.map(function (item) {
+    //         return {
+
+    //             Name: item.Name,
+    //             age: item.age,
+    //             salary: item.salary + 5000,
+    //         }
+
+    //     });
+
+    //     // document.write(Semploye)
+    //     document.write(JSON.stringify(Semploye));
+    // </script>
+
+</html>
