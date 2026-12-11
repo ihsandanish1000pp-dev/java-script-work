@@ -10,7 +10,8 @@
 <body>
 
 
-    <h1> Object and Object Methods</h1>
+    <h1> Object and Object Methods 1</h1>
+    <div id="result"></div>
 </body>
 
 
@@ -247,7 +248,7 @@
 
     // list.forEach(function (item) {
     //     document.write(
-            
+
     //         `
     //     Name: ${item.Name}<br/>
     //     Age: ${item.age}<br/>
@@ -257,18 +258,61 @@
     //     );
     // });
 
-    let person = {
-        firstName: "John",
-        lastName: "Doe",
-        age: 50,
+    // let person = {
+    //     firstName: "John",
+    //     lastName: "Doe",
+    //     age: 50,
 
-        fullName: function() {
-            return this.firstName + " " + this.lastName;
-        }
-    };
+    //     fullName: function () {
+    //         return this.firstName + " " + this.lastName;
+    //     }
+    // };
 
-    person.age = 51;
-    document.write(person.fullName() + " is " + person.age);
+    // person.age = 51;
+    // document.write(person.fullName() + " is " + person.age);
+
+
+
+
+
+
+
+    // let std = {
+    //     Name: 'Ihsan',
+    //     LastName: 'Danihs',
+    //     age: 33,
+    // }
+
+
+    // document.write(std.Name + "</br>", std.LastName + "</br>", std.age)
+
+
+
+
+    let Employe = [
+
+        { Name: 'Ihsan', salary: 50000 },
+        { Name: 'Danihs', salary: 20000 },
+        { Name: 'khan', salary: 30000 },
+        { Name: 'Bangash', salary: 40000 },
+        { Name: 'Noman', salary: 60000 },
+        { Name: 'Tayyb', salary: 80000 },
+    ];
+
+
+    let NewEmploye = Employe.map(function (item) {
+
+        return `
+           
+             <div> 
+                    ${item.Name}
+                    ${item.salary};
+                </div>
+          
+          `
+    })
+
+    document.getElementById('result').innerHTML = NewEmploye.join("");
 
 </script>
 

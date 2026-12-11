@@ -14,13 +14,13 @@
 
     <h2>My Store</h2>
 
-    <input type="text" id="search" placeholder="Search products...">
-
+    <!-- <input type="text" id="search" placeholder="Search products..."> -->
+    <!-- 
     <select id="priceFilter">
         <option value="all">All Products</option>
         <option value="2000">Above Rs. 2000</option>
         <option value="5000">Above Rs. 5000</option>
-    </select>
+    </select> -->
 
     <div id="products"></div>
 
@@ -32,50 +32,86 @@
 
     <script>
 
+        // let product = [
+        //     { Name: 'Laptop', price: 40000 },
+        //     { Name: 'Mobile', price: 30000 },
+        //     { Name: 'Screen', price: 4000 },
+        //     { Name: 'Keyboard', price: 6000 },
+        //     { Name: 'Mouse', price: 1000 }
+        // ];
+
+        // let search = document.getElementById('search');
+        // let priceFilter = document.getElementById('priceFilter');
+        // let products = document.getElementById('products');
+
+        // function displayProducts() {
+
+        //     let searchValue = search.value.toLowerCase();
+        //     let priceValue = priceFilter.value;
+
+        //     let filteredProducts = product.filter(function (item) {
+
+        //         let matchName = item.Name.toLowerCase().includes(searchValue);
+
+        //         let matchPrice = priceValue === 'all' || item.price > Number(priceValue);
+
+        //         return matchName && matchPrice;
+        //     });
+
+        //     let NewProduct = filteredProducts.map(function (item) {
+
+        //         return `
+        //     <div>
+        //         <h3>${item.Name}</h3>
+        //         <p>Price: Rs. ${item.price}</p>
+        //     </div>
+        // `;
+        //     });
+
+        //     products.innerHTML = NewProduct.join('');
+        // }
+
+        // search.addEventListener('input', displayProducts);
+
+        // priceFilter.addEventListener('change', displayProducts);
+
+        // displayProducts();
+
+
+
+
+
+
+
+
+
+
+        //  let pro = ['Laptop' , 'Mobile' , 'Mouse' , 'Keyborad'];
+
+        //  let Newpro = pro.find(function(item){
+        //      return item.length>6
+        //  })
+
+        //  document.write(Newpro)
+
+
+
+
         let product = [
-            { Name: 'Laptop', price: 40000 },
-            { Name: 'Mobile', price: 30000 },
-            { Name: 'Screen', price: 4000 },
-            { Name: 'Keyboard', price: 6000 },
-            { Name: 'Mouse', price: 1000 }
+
+            { Name: 'Laptop', Price: 10000 },
+            { Name: 'Mouse', Price: 6000 },
+            { Name: 'KyeBorad', Price: 15000 },
+            { Name: 'Screen', Price: 52000 },
         ];
 
-        let search = document.getElementById('search');
-        let priceFilter = document.getElementById('priceFilter');
-        let products = document.getElementById('products');
 
-        function displayProducts() {
+        let NewProduct = product.find(function (item) {
+            return item.Price > 10000
+        });
 
-            let searchValue = search.value.toLowerCase();
-            let priceValue = priceFilter.value;
-
-            let filteredProducts = product.filter(function (item) {
-
-                let matchName = item.Name.toLowerCase().includes(searchValue);
-
-                let matchPrice = priceValue === 'all' || item.price > Number(priceValue);
-
-                return matchName && matchPrice;
-            });
-
-            let NewProduct = filteredProducts.map(function (item) {
-
-                return `
-            <div>
-                <h3>${item.Name}</h3>
-                <p>Price: Rs. ${item.price}</p>
-            </div>
-        `;
-            });
-
-            products.innerHTML = NewProduct.join('');
-        }
-
-        search.addEventListener('input', displayProducts);
-
-        priceFilter.addEventListener('change', displayProducts);
-
-        displayProducts();
+        document.write(`Name :`, NewProduct.Name + "</br>"  ) 
+        document.write(`Price :`, NewProduct.Price)
 
     </script>
 </body>
