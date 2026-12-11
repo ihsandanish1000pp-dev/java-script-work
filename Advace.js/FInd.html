@@ -14,9 +14,9 @@
 
     <h2>Search Employee</h2>
 
-    <input type="number" id="empId" placeholder="Enter Employee ID">
+    <!-- <input type="number" id="empId" placeholder="Enter Employee ID">
 
-    <button id="searchBtn">Search</button>
+    <button id="searchBtn">Search</button> -->
 
     <div id="result"></div>
 </body>
@@ -43,36 +43,104 @@
 
 
 
-    let employees = [
-        { id: 101, name: 'Ihsan', salary: 50000 },
-        { id: 102, name: 'Danish', salary: 60000 },
-        { id: 103, name: 'Khan', salary: 70000 },
-        { id: 104, name: 'Bangash', salary: 80000 }
+    // let employees = [
+    //     { id: 101, name: 'Ihsan', salary: 50000 },
+    //     { id: 102, name: 'Danish', salary: 60000 },
+    //     { id: 103, name: 'Khan', salary: 70000 },
+    //     { id: 104, name: 'Bangash', salary: 80000 }
+    // ];
+
+    // let searchBtn = document.getElementById('searchBtn');
+
+    // searchBtn.addEventListener('click', function () {
+
+    //     let id = Number(document.getElementById('empId').value);
+
+    //     let employee = employees.find(function (item) {
+    //         return item.id === id;
+    //     });
+
+    //     if (employee) {
+    //         document.getElementById('result').innerHTML = `
+    //         <h3>Employee Found</h3>
+    //         <p>Name: ${employee.name}</p>
+    //         <p>ID: ${employee.id}</p>
+    //         <p>Salary: Rs ${employee.salary}</p>
+    //     `;
+    //     } else {
+    //         document.getElementById('result').innerHTML =
+    //             'Employee Not Found';
+    //     }
+
+    // });
+
+
+
+
+    // let numbers = [10, 20, 30, 40, 50];
+
+    // let result1 = numbers.find(function (item) {
+    //     return item > 20;
+    // });
+
+    // let result2 = numbers.filter(function (item) {
+    //     return item > 20;
+    // });
+
+    // console.log(result1);
+    // console.log(result2);
+
+
+
+
+
+
+
+    // let employee = [
+
+    //     { Name: 'Ihsan', id: 101 },
+    //     { Name: 'Danihs', id: 102 },
+    //     { Name: 'khan', id: 103 },
+    //     { Name: 'Bangash', id: 104 },
+    //     { Name: 'Noman', id: 105 },
+    //     { Name: 'Hamaz', id: 106 },
+    //     { Name: 'Sami', id: 106 },
+    // ];
+
+    //  let Newemploye = employee.find(function(item){
+    //     return item.id>103
+    //  })
+
+    //    document.write(Newemploye.id)
+
+
+
+
+    let products = [
+        { id: 1, name: 'Mobile', price: 50000, stock: 10 },
+        { id: 2, name: 'Laptop', price: 120000, stock: 5 },
+        { id: 3, name: 'Mouse', price: 1500, stock: 0 },
+        { id: 4, name: 'Keyboard', price: 3000, stock: 15 },
+        { id: 5, name: 'Monitor', price: 25000, stock: 0 }
     ];
 
-    let searchBtn = document.getElementById('searchBtn');
 
-    searchBtn.addEventListener('click', function () {
+    let NewProduct = products.find(function (item) {
 
-        let id = Number(document.getElementById('empId').value);
+        return item.id === 3
 
-        let employee = employees.find(function (item) {
-            return item.id === id;
-        });
+        document.getElementById('result').innerHTML = `
+               
+                <div> 
+                          ${NewProduct.name},
+                          ${NewProduct.price},
+                          ${NewProduct.stock}
+                    </div>
 
-        if (employee) {
-            document.getElementById('result').innerHTML = `
-            <h3>Employee Found</h3>
-            <p>Name: ${employee.name}</p>
-            <p>ID: ${employee.id}</p>
-            <p>Salary: Rs ${employee.salary}</p>
-        `;
-        } else {
-            document.getElementById('result').innerHTML =
-                'Employee Not Found';
-        }
+             `
+    })
 
-    });
+    document.getElementById('result').innerHTML = NewProduct;
 </script>
 
 </html>
