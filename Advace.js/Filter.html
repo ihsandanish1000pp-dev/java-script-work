@@ -10,14 +10,14 @@
 <body>
     <!-- Filter Method -->
 
-    <!-- <div id="products"></div> -->
+    <div id="products"></div>
 
 
     <h2>Our Products</h2>
 
-    <button id="filterBtn">Show Products Above 10000</button>
+    <!-- <button id="filterBtn">Show Products Above 10000</button> -->
 
-    <div id="products"></div>
+    <!-- <div id="products"></div> -->
 </body>
 
 
@@ -62,44 +62,131 @@
 
 
 
-    let products = [
-        { Name: 'Laptop', Price: 40000 },
-        { Name: 'Mouse', Price: 1000 },
-        { Name: 'Keyboard', Price: 2000 },
-        { Name: 'Mobile', Price: 30000 },
-        { Name: 'Screen', Price: 15000 },
-        { Name: 'Charger', Price: 500 }
+    // let products = [
+    //     { Name: 'Laptop', Price: 40000 },
+    //     { Name: 'Mouse', Price: 1000 },
+    //     { Name: 'Keyboard', Price: 2000 },
+    //     { Name: 'Mobile', Price: 30000 },
+    //     { Name: 'Screen', Price: 15000 },
+    //     { Name: 'Charger', Price: 500 }
+    // ];
+
+    // function showProducts(data) {
+
+    //     let productHTML = data.map(function (item) {
+    //         return `
+    //         <div>
+    //             <h3>${item.Name}</h3>
+    //             <p>Price: Rs ${item.Price}</p>
+    //         </div>
+    //     `;
+    //     });
+
+    //     document.getElementById('products').innerHTML =
+    //         productHTML.join('');
+    // }
+
+    // showProducts(products);
+
+
+
+    // document.getElementById('filterBtn').addEventListener('click', function () {
+
+    //     let NewProduct = products.filter(function (item) {
+    //         return item.Price >= 10000;
+    //     });
+
+    //     showProducts(NewProduct);
+
+    // });
+
+
+
+
+
+    // let arr = [1000, 2000, 3000, 4000, 5000, 6000, 7000];
+
+    // let Newarr = arr.filter(function (item) {
+    //     return item > 3000
+    // })
+    // document.write(Newarr)
+
+
+
+    // let name = ['Ihsan', 'Danihs', 'Khan', 'Bangash'];
+
+    // let Lname = name.filter(function (item) {
+    //     return item.length > 4
+    // })
+
+    // document.write(Lname)
+
+
+
+
+
+    // let product = [
+    //     { Name: 'Laptop', price: 6000 },
+    //     { Name: 'Mouse', price: 1000 },
+    //     { Name: 'Keyborad', price: 2000 },
+    //     { Name: 'CPU', price: 3000 },
+    // ];
+
+
+    // let NewProduct = product.filter(function (item) {
+    //     return item.price > 2000;
+
+    // })
+
+    // console.log(NewProduct)
+    // document.write(NewProduct)
+
+
+
+
+
+
+
+    let product = [
+
+        { Name: 'Laptop', price: 1000 },
+        { Name: 'Mobile', price: 2000 },
+        { Name: 'Screen', price: 4000 },
+        { Name: 'Keyborad', price: 6000 },
     ];
 
-    // All products display
-    function showProducts(data) {
-
-        let productHTML = data.map(function (item) {
-            return `
-            <div>
-                <h3>${item.Name}</h3>
-                <p>Price: Rs ${item.Price}</p>
-            </div>
-        `;
-        });
-
-        document.getElementById('products').innerHTML =
-            productHTML.join('');
-    }
-
-    showProducts(products);
-
-
-    // Filter button
-    document.getElementById('filterBtn').addEventListener('click', function () {
-
-        let NewProduct = products.filter(function (item) {
-            return item.Price >= 10000;
-        });
-
-        showProducts(NewProduct);
-
+    let pfilter = product.filter(function (item) {
+        return item.price >= 2000
     });
+
+
+    let NewProduct = pfilter.map(function (item) {
+
+        return `
+            
+              <div>
+                   
+                     <h5> Name :  ${item.Name} </h5>
+                     <p>  Price :  ${item.price}</p>
+                </div>
+          `
+    })
+
+
+    document.getElementById('products').innerHTML = NewProduct.join("")
+
+
+
+
+
+
+    let name = ['Ihsan' , 'Danish' , 'Khan' , 'Ali' , 'Bangash'];
+
+    let Newname = name.filter(function(item){
+        return item.length>4
+    })
+
+    document.write(Newname);
 
 </script>
 
