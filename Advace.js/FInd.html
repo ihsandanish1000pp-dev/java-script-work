@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Find Method</h1>
+
+
+
+    <h2>Search Employee</h2>
+
+    <input type="number" id="empId" placeholder="Enter Employee ID">
+
+    <button id="searchBtn">Search</button>
+
+    <div id="result"></div>
+</body>
+
+
+<script>
+
+    // let list = ['Ihsan' , 'Danish' , 'Khan' , 'Bangash' , 'Ibrar'];
+    // let Newlist = list.find(function(item){
+    //     return item.length>3
+    // })
+
+    // document.write(Newlist)
+
+
+
+    //  let Num = [20,30,40,50,60,70,80];
+    //  let Newnum = Num.find(function(item){
+    //      return item>40
+    //  })
+
+    //  document.write(Newnum);
+
+
+
+
+    let employees = [
+        { id: 101, name: 'Ihsan', salary: 50000 },
+        { id: 102, name: 'Danish', salary: 60000 },
+        { id: 103, name: 'Khan', salary: 70000 },
+        { id: 104, name: 'Bangash', salary: 80000 }
+    ];
+
+    let searchBtn = document.getElementById('searchBtn');
+
+    searchBtn.addEventListener('click', function () {
+
+        let id = Number(document.getElementById('empId').value);
+
+        let employee = employees.find(function (item) {
+            return item.id === id;
+        });
+
+        if (employee) {
+            document.getElementById('result').innerHTML = `
+            <h3>Employee Found</h3>
+            <p>Name: ${employee.name}</p>
+            <p>ID: ${employee.id}</p>
+            <p>Salary: Rs ${employee.salary}</p>
+        `;
+        } else {
+            document.getElementById('result').innerHTML =
+                'Employee Not Found';
+        }
+
+    });
+</script>
+
+</html>
