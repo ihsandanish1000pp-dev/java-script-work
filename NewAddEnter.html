@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Add Event Listener</h1>
+    <h3 id="counter"> 0 </h3>
+    <button id="btn"> counter + </button>
+    <button id="btns"> counter - </button>
+</body>
+
+
+<script>
+    let i = 0;
+
+    document.getElementById('btn').addEventListener('click', greet);
+    function greet() {
+        i++
+        document.getElementById('counter').innerHTML = i;
+    }
+
+
+    document.getElementById('btn').addEventListener('mouseenter', colorChange);
+
+    function colorChange() {
+        document.getElementById('counter').style.color = 'red'
+        document.getElementById('counter').style.fontSize = '40px'
+    }
+
+
+    document.getElementById('btn').addEventListener('mouseleave', colorBlack);
+
+    function colorBlack() {
+        document.getElementById('counter').style.color = 'black'
+    }
+
+
+    document.getElementById('btns').addEventListener('click', minuse);
+
+    function minuse() {
+        i--
+        document.getElementById('counter').innerHTML = i;
+    }
+
+    document.getElementById('btns').addEventListener('mouseenter', colorBlue);
+
+    function colorBlue() {
+        document.getElementById('counter').style.color = 'blue'
+    }
+</script>
+
+</html>

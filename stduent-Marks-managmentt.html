@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Student Marks Calculator</title>
+</head>
+
+<body>
+
+    <h1>Student Marks Calculator</h1>
+
+    <input type="text" id="studentName" placeholder="Student Name">
+
+    <input type="number" id="marks" placeholder="Enter Marks">
+
+    <button id="checkBtn">Check Result</button>
+
+    <div id="result"></div>
+
+
+       <script>
+             
+               document.getElementById('checkBtn').addEventListener('click', checkResult);
+               function checkResult(){
+                  let name = document.getElementById('studentName').value;
+                  let Marks = document.getElementById('marks').value;
+
+                  if(Marks >= 50){
+                     document.getElementById('result').innerHTML=(
+                         `
+                           <div> 
+                               <h2> ${name}</h2>
+                               <b> resutl-: pass</b>
+                            </div>  
+                         `
+                     )
+                  } else{
+                      
+                       document.getElementById('result').innerHTML=(
+                          `
+                             <h2>${name}</h2>
+                             <p> result-: Fail </p>
+                          `
+                       );
+                  }
+               }
+       </script>
+</body>
+
+</html>
