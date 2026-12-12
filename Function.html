@@ -6,41 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 
-
-    <style>
-        body {
-            margin: 0%;
-            background-color: aliceblue;
-        }
- 
-
-        .prod{
-
-               
-        }
          
 
-
-        /* .studentList {
-            background-color: white;
-            width: 350px;
-            padding: 20px;
-            margin: 20px auto;
-            border-radius: 12px;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-            border-left: 5px solid blue;
-            display: flex;
-        } 
-         .student h2 {
-            color: #ff00f7;
-            margin-top: 0;
-        }
-
-        .student p {
-            color: #333;
-            line-height: 1.6;
-        }
-    </style>
 </head>
 
 <body>
@@ -435,59 +402,66 @@
 
 
 
-
-
-
-
-
-
-
-
-
    
-   let product = [
+//    let product = [
 
-        {
-              Name : 'Laptop',
-              price : 20000,
+//         {
+//               Name : 'Laptop',
+//               price : 20000,
 
-        },
+//         },
 
-        {
-            Name : 'Mouse',
-            price : 400,
-        },
+//         {
+//             Name : 'Mouse',
+//             price : 400,
+//         },
 
-        {
-            Name : 'Keybord',
-            price: 600
-        },
+//         {
+//             Name : 'Keybord',
+//             price: 600
+//         },
 
-        {
-            Name : 'Screen',
-            price : 4000
-        },
+//         {
+//             Name : 'Screen',
+//             price : 4000
+//         },
         
-   ]
+//    ]
   
 
 
-      function productList(){
+//       function productList(){
 
-         product.forEach(function(item){
-             document.write(
-                 `
-                     <div class = "prod">
-                            <h2> Product Name : ${item.Name} </h2>
-                            <p> Product Price :  ${item.price}</p>
-                        </div>
-                 `
-             )
-         })
-      }
+//          product.forEach(function(item){
+//              document.write(
+//                  `
+//                      <div class = "prod">
+//                             <h2> Product Name : ${item.Name} </h2>
+//                             <p> Product Price :  ${item.price}</p>
+//                         </div>
+//                  `
+//              )
+//          })
+//       }
 
 
-       productList();
+//        productList();
+
+
+
+
+
+   function add(){
+       let a = 5;
+       let b = 5;
+       let c = a+b;
+
+
+       return(c)
+    }
+
+    
+      document.write(add())
 </script>
 
 </html>

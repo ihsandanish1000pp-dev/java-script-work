@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h4>Function B</h4>
+</body>
+
+
+
+<script>
+
+    function HelloIhsan() {
+        document.write('Hello Ihsan')
+    }
+
+    HelloIhsan()
+
+
+
+    // function Employe() {
+
+    //     let totalSalary = 0;
+    //     let list = [
+    //         { Name: 'Ihsan', salary: 100000 },
+    //         { Name: 'Danihs', salary: 30000 },
+    //         { Name: 'Khan', salary: 70000 },
+    //         { Name: 'Bangash', salary: 60000 },
+    //     ];
+
+    //     list.forEach(function (item) {
+
+    //         let totalSalary = totalSalary + item.salary
+    //         document.write(
+    //             `
+    //                  <div>
+    //                        <h3> Name: ${item.Name} </h3>
+    //                        <p> salary : ${item.salary}</p>
+
+    //                     </div>
+    //               `
+    //         );
+    //     });
+    //     document.write(`Total Salary: ${totalSalary}`);
+    // }
+
+    //         Employe()
+
+
+
+
+
+    // function Employe() {
+
+    //     let totalSalary = 0;
+
+    //     let list = [
+    //         { Name: 'Ihsan', salary: 100000 },
+    //         { Name: 'Danihs', salary: 30000 },
+    //         { Name: 'Khan', salary: 70000 },
+    //         { Name: 'Bangash', salary: 60000 },
+    //     ];
+
+    //     list.forEach(function (item) {
+
+    //         totalSalary = totalSalary + item.salary;
+
+    //         document.write(`
+    //         <div>
+    //             <h3>Name: ${item.Name}</h3>
+    //             <p>Salary: ${item.salary}</p>
+
+    //         </div>
+    //     `);
+
+    //     });
+
+    //     document.write(`<h2>Total Salary: ${totalSalary}</h2>`);
+    // }
+
+    // Employe();
+
+
+
+
+    let EmployeList = [
+
+        { Name: 'Ihsan', salary: 10000 },
+        { Name: 'Noman', salary: 20000 },
+        { Name: 'Bangash', salary: 30000 },
+        { Name: 'Khan', salary: 40000 },
+        { Name: 'Danish', salary: 50000 },
+    ];
+
+    function Employesalary() {
+        let totalSalary = 0
+        let highestSalary = 0;
+        let lowestSalary = Infinity;
+        EmployeList.forEach(function (item) {
+
+
+            if (item.salary > highestSalary) {
+                highestSalary = item.salary
+            };
+
+            if (item.salary < lowestSalary) {
+                lowestSalary = item.salary
+            }
+
+            totalSalary = totalSalary + item.salary;
+            document.write(
+                `
+                  <h1> Name: ${item.Name}  </h1>
+                  <p>  Salary : ${item.salary} </p>
+               `
+            );
+        });
+
+        let average = totalSalary / EmployeList.length;
+
+        document.write(`
+        <hr>
+        <h2>Total Salary: ${totalSalary}</h2>
+        <h2>Highest Salary: ${highestSalary}</h2>
+        <h2>Lowest Salary: ${lowestSalary}</h2>
+        <h2>Average Salary: ${average}</h2>
+    `);
+    }
+
+
+    Employesalary()
+</script>
+
+</html>

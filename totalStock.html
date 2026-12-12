@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Total Stock </h1>
+</body>
+
+
+<script>
+    // let product = [
+
+    //     { Name: 'Laptop', Stock: 10 },
+    //     { Name: 'Mouse', Stock: 70 },
+    //     { Name: 'Keybord', Stock: 0 },
+    //     { Name: 'Hp Laptop', Stock: 60 },
+    //     { Name: 'Dell Laptop', Stock: 30 },
+    //     { Name: 'Screen', Stock: 10 },
+    //     { Name: 'charger', Stock: 0 },
+    // ];
+
+
+    // function stack() {
+
+    //     let stock = 0;
+    //     product.forEach(function (item) {
+    //         stock = stock + item.Stock;
+
+    //         if (item.Stock === 0) {
+    //             document.write('out of Stock')
+    //         }
+    //         document.write(
+    //             `
+    //                 <h2> Name: ${item.Name} </h2>
+    //                 <p> stock : ${item.Stock}</p>    
+    //          `
+    //         )
+    //     })
+    // }
+
+
+    // stack();
+
+
+
+
+
+
+    let student = [
+        { Name: 'Ihsan', Attendance: 'Present' },
+        { Name: 'Noman', Attendance: 'Absent' },
+        { Name: 'Danish', Attendance: 'Present' },
+        { Name: 'Khan', Attendance: 'Leave' },
+        { Name: 'Ali', Attendance: 'Present' },
+        { Name: 'Ahmed', Attendance: 'Absent' },
+        { Name: 'Usman', Attendance: 'Leave' }
+    ];
+
+
+    function listStudent() {
+
+        let Present = 0;
+        let Absent = 0;
+        let Leave = 0;
+        let Total = 0;
+        student.forEach(function (item) {
+            if (item.Attendance === 'Present') {
+                Present++
+            }
+
+            else if (item.Attendance === 'Absent') {
+                Absent++
+            }
+
+            else if (item.Attendance === 'Leave') {
+                Leave++
+            }
+            document.write(
+                `
+                   ${item.Name}
+                   ${item.Attendance}
+               `
+            )
+
+
+            document.write(
+                `
+                      <div> 
+                        <h2> Parsent : ${Present}</h2> 
+                        <p> Absent : ${Absent}</p>
+                        <p> Parsent : ${Leave}</p>
+                        <h2> Total Student:  ${student.length}</h2>
+                         </div>
+                   `
+            )
+
+        })
+    }
+
+    listStudent()
+</script>
+
+</html>
